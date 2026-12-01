@@ -92,25 +92,25 @@ const STUDY_GUIDES = [
     course: "DENT 604 – Biochemistry",
     exam:   "Exam IV",
     file:   "biochem-exam-4.html",
-    desc:   "Lectures 61–82. Guide in progress."
+    desc:   "Lectures 61–82."
   },
   {
     course: "DENT 604 – Biochemistry",
     exam:   "Final Exam",
     file:   "biochem-final.html",
-    desc:   "Lectures 1–82. Guide in progress."
+    desc:   "Lectures 1–82."
   },
   {
     course: "DENT 616-1A – Caries I / Intro to Operative",
     exam:   "Midterm",
     file:   "operative-midterm.html",
-    desc:   "Caries detection and risk assessment, fundamentals of operative, nomenclature, instruments, amalgam manipulation, Class I preparations, and bonding. Guide in progress."
+    desc:   "Caries detection and risk assessment, fundamentals of operative, nomenclature, instruments, amalgam manipulation, Class I preparations, and bondings."
   },
   {
     course: "DENT 616-1A – Caries I / Intro to Operative",
     exam:   "Final",
     file:   "operative-final.html",
-    desc:   "Cumulative: everything from the midterm plus composites, glass ionomer, matrices, Class II and Class III preparations, and rubber dam isolation. Guide in progress."
+    desc:   "Cumulative: In Progress."
   },
   {
     course: "DENT 649-1 – Comprehensive General Dentistry Assessment",
@@ -122,7 +122,7 @@ const STUDY_GUIDES = [
     course: "DENT 649-1 – Comprehensive General Dentistry Assessment",
     exam:   "Final",
     file:   "cgda-final.html",
-    desc:   "INBDE-format review across the full D1 year. Guide in progress."
+    desc:   "INBDE-format review across the full D1 year."
   },
   {
     course: "DENT 620-1 – Dental Morphology & Occlusion",
