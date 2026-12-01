@@ -68,7 +68,7 @@ const STUDY_GUIDES = [
     course: "DENT 601A/B – Microscopic & Developmental Anatomy (Histology)",
     exam:   "Exam 4",
     file:   "histology-exam-4.html",
-    desc:   "Final block of the semester. Guide in progress."
+    desc:   "Final block of the semester."
   },
   {
     course: "DENT 604 – Biochemistry",
